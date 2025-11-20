@@ -1,0 +1,4 @@
+./.venv
+./.venv/
+MailHandlers/credentials.json
+MailHandlers/token.json
